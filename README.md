@@ -1,18 +1,23 @@
 ### 𝗛𝗶, 𝗜’𝗺 𝗖𝗲𝘀𝗮𝗿 𝗩𝗲𝗴𝗮 👋🏽
+Junior Software Developer | Backend Development
 
-### About me
-Junior Software Developer focused on backend development. I enjoy building real-world systems using OOP and databases. Always learning, improving and aiming to contribute to meaningful tech projects. 
+Software Engineering student focused on backend development, databases and software architecture.
+
+I build real-world projects using JavaScript, Node.js, Express, MySQL, Java, Docker and AWS, with an emphasis on clean architecture, secure development and understanding how systems work from end to end.
 
 C1 English speaker by Cambridge.
-
 
 
 📍Puebla, Mexico. 🇲🇽
 
 
-📖 CURRENTLY WORKING WITH...
-- Advanced Data Bases 
-- Professional Architecture
+📖 CURRENTLY FOCUSED ON...
+- Backend Development
+- REST APIs
+- Databases & SQL
+- Docker & Cloud Deployment
+- Software Architecture
+- Data Structures & Algorithms
 - Scrum & Sprints
 
 
@@ -23,22 +28,30 @@ C1 English speaker by Cambridge.
 ### My Skills Include
 
 # Languages: 
-
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+
+# Databases:
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle%20Database-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 
 # Frameworks:
 <img src="https://img.shields.io/badge/SPRING_BOOT-6DB33F?style=for-the-badge&logo=springboot&logoColor=white">
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white) 
 
-# Tools: 
+# Cloud / DevOps:
+<img src="https://img.shields.io/badge/DOCKER-2496ED?style=for-the-badge&logo=docker&logoColor=white">
+![AWS EC2](https://img.shields.io/badge/AWS%20EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+# Tools: 
 ![VSCode](https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![GDB Debugger](https://img.shields.io/badge/GDB%20Debugger-008000?style=for-the-badge&logo=gnu&logoColor=white)
-<img src="https://img.shields.io/badge/DOCKER-2496ED?style=for-the-badge&logo=docker&logoColor=white">
+
 
 
