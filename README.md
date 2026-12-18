@@ -1,5 +1,5 @@
 ### 𝗛𝗶, 𝗜’𝗺 𝗖𝗲𝘀𝗮𝗿 𝗩𝗲𝗴𝗮 👋🏽
-Software Developer | Backend Development
+## Software Developer | Backend Development
 
 Software Engineering student focused on backend development, databases and software architecture.
 
